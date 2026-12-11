@@ -1,0 +1,15 @@
+{
+  "id": "linuxSmilies",
+  "name": "Linux Smilies",
+  "description": "Native DMS smiley & emoji picker popup with bilingual search, history, and direct Wayland insertion",
+  "version": "1.0.0",
+  "author": "kosh",
+  "icon": "mood",
+  "type": "daemon",
+  "capabilities": ["daemon", "ipc", "emoji-picker"],
+  "component": "./SmiliesDaemon.qml",
+  "settings": "./SmiliesSettings.qml",
+  "requires_dms": ">=1.2.0",
+  "dependencies": ["python3", "wl-clipboard", "wtype"],
+  "permissions": ["settings_read", "settings_write", "process"]
+}
